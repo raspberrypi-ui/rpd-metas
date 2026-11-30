@@ -1,3 +1,9 @@
+rpd-metas (1.42) trixie; urgency=medium
+
+  * Remove VSCode from full image
+
+ -- Simon Long <simon@raspberrypi.com>  Mon, 30 Nov 2026 14:31:51 +0000
+
 rpd-metas (1.41) trixie; urgency=medium
 
   * Add browsers to full image

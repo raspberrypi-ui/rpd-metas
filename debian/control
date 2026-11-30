@@ -101,7 +101,7 @@ Description: Complete Raspberry Pi Desktop on Wayland
 
 Package: rpd-recommended-software
 Architecture: any
-Recommends: ${misc:Depends}, wolfram-engine, claws-mail, realvnc-vnc-viewer, libreoffice-pi, scratch3, code-the-classics, code, kicad,
+Recommends: ${misc:Depends}, wolfram-engine, claws-mail, realvnc-vnc-viewer, libreoffice-pi, scratch3, code-the-classics, kicad,
  code-the-classics-2, sense-emu-tools, chromium, firefox [!amd64], firefox-esr [amd64]
 Description: Raspberry Pi Recommended Software
  Packages installed by Recommended Software application
