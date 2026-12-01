@@ -2,7 +2,7 @@
 if ! pgrep -f pishutdown ; then
   /usr/bin/pishutdown
 else
-  if ! rcn nonint get_matching_pis 45 > /dev/null; then
+  if ! rcn get_matching_pis 45 > /dev/null; then
     /usr/bin/pkill orca
     /sbin/shutdown -h now
   fi

@@ -12,7 +12,7 @@ if [ ! -f "$HOME/.config/kanshi/config" ] ; then
   touch "$HOME/.config/kanshi/config"
 fi
 
-PIGEN=$(rcn nonint get_pi_gen)
+PIGEN=$(rcn get_pi_gen)
 
 if [ "$PIGEN" -ne 0 ]; then
     export WLR_DRM_FORCE_LIBLIFTOFF=1

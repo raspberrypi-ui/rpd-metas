@@ -5,7 +5,7 @@ set -e
 case "${1}" in
   configure)
     if [ -z "$2" ]; then
-      rcn nonint set_wayland 0 || true
+      rcn set_wayland 0 || true
     fi
     ;;
 
